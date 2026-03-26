@@ -87,7 +87,7 @@ class UIFunctions(MainWindow) :
         self.shadow.setBlurRadius(40)
         self.shadow.setXOffset(0)
         self.shadow.setYOffset(0)
-        self.shadow.setColor(QtGui.QColor(0, 0, 0, 255))
+        self.shadow.setColor(QtGui.QColor(0, 0, 0, 240))
         self.ui.drop_shadow_frame.setGraphicsEffect(self.shadow)
 
         # MINIMIZE 
